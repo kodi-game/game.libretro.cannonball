@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.cannonball\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-01-30 03:30i\n"
-"PO-Revision-Date: 2026-08-22 09:38+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-cannonball/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Cannonball"
@@ -27,275 +27,275 @@ msgstr "Cannonball es una versión mejorada del mítico arcade de carreras OutRu
 
 msgctxt "#30036"
 msgid "Game Menu"
-msgstr ""
+msgstr "Menú del Juego"
 
 msgctxt "#30037"
 msgid "Configure the in-game menu."
-msgstr ""
+msgstr "Configura el menú del juego."
 
 msgctxt "#30038"
 msgid "Display main menu when launching the core. When disabled, core will boot directly into attract mode."
-msgstr ""
+msgstr "Muestra el menú principal al iniciar el núcleo. Si está desactivado, el núcleo arranca directamente en el modo de atracción."
 
 msgctxt "#30039"
 msgid "Set speed of the scrolling road animation shown behind the main menu."
-msgstr ""
+msgstr "Indica la velocidad de la animación de la carretera en movimiento que se muestra detrás del menú principal."
 
 msgctxt "#30040"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30041"
 msgid "Configure frame rate, widescreen and resolution settings."
-msgstr ""
+msgstr "Configura los ajustes de tasa de fotogramas, pantalla panorámica y resolución."
 
 msgctxt "#30042"
 msgid "Set internal frame rate. In 'Original' mode, game logic, road scrolling and sprite zooming update at 30fps, but the horizon scrolls at 60fps."
-msgstr ""
+msgstr "Indica la tasa de fotogramas interna. En el modo 'Original', la lógica del juego, el desplazamiento de la carretera y el zoom de los sprites se actualizan a 30fps, pero el horizonte se desplaza a 60fps."
 
 msgctxt "#30043"
 msgid "Extend the play area to a widescreen aspect. Base internal resolution is set to 398x224, increasing the screen width by 25%."
-msgstr ""
+msgstr "Amplía el área de juego a una relación de aspecto panorámica. La resolución interna base pasa a 398x224, lo que aumenta el ancho de la pantalla un 25%."
 
 msgctxt "#30044"
 msgid "Double the game's internal resolution from the original 320x224 to 640x448 (768x448 in widescreen mode). Increases the fidelity of rendered sprites and the road."
-msgstr ""
+msgstr "Duplica la resolución interna del juego de los 320x224 originales a 640x448 (768x448 en modo panorámico). Aumenta la fidelidad de los sprites renderizados y de la carretera."
 
 msgctxt "#30045"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30046"
 msgid "Configure sound and music settings."
-msgstr ""
+msgstr "Configura los ajustes de sonido y música."
 
 msgctxt "#30047"
 msgid "Allow playback of music and sound effects."
-msgstr ""
+msgstr "Permite la reproducción de la música y los efectos de sonido."
 
 msgctxt "#30048"
 msgid "Set playback volume of custom WAV music tracks. Does not affect original arcade music or external BIN music. 50% matches the historical SDL attenuation; values above 100% may clip when mixed with sound effects."
-msgstr ""
+msgstr "Indica el volumen de reproducción de las pistas de música WAV personalizadas. No afecta a la música arcade original ni a la música BIN externa. El 50% coincide con la atenuación histórica de SDL; los valores por encima del 100% pueden saturar al mezclarse con los efectos de sonido."
 
 msgctxt "#30049"
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 msgctxt "#30050"
 msgid "10%"
-msgstr ""
+msgstr "10%"
 
 msgctxt "#30051"
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 msgctxt "#30052"
 msgid "30%"
-msgstr ""
+msgstr "30%"
 
 msgctxt "#30053"
 msgid "40%"
-msgstr ""
+msgstr "40%"
 
 msgctxt "#30054"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30055"
 msgid "60%"
-msgstr ""
+msgstr "60%"
 
 msgctxt "#30056"
 msgid "70%"
-msgstr ""
+msgstr "70%"
 
 msgctxt "#30057"
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 msgctxt "#30058"
 msgid "90%"
-msgstr ""
+msgstr "90%"
 
 msgctxt "#30059"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 msgctxt "#30060"
 msgid "110%"
-msgstr ""
+msgstr "110%"
 
 msgctxt "#30061"
 msgid "120%"
-msgstr ""
+msgstr "120%"
 
 msgctxt "#30062"
 msgid "130%"
-msgstr ""
+msgstr "130%"
 
 msgctxt "#30063"
 msgid "140%"
-msgstr ""
+msgstr "140%"
 
 msgctxt "#30064"
 msgid "150%"
-msgstr ""
+msgstr "150%"
 
 msgctxt "#30065"
 msgid "160%"
-msgstr ""
+msgstr "160%"
 
 msgctxt "#30066"
 msgid "170%"
-msgstr ""
+msgstr "170%"
 
 msgctxt "#30067"
 msgid "180%"
-msgstr ""
+msgstr "180%"
 
 msgctxt "#30068"
 msgid "190%"
-msgstr ""
+msgstr "190%"
 
 msgctxt "#30069"
 msgid "200%"
-msgstr ""
+msgstr "200%"
 
 msgctxt "#30070"
 msgid "Enable audio while core is in attract mode."
-msgstr ""
+msgstr "Activa el audio mientras el núcleo está en modo de atracción."
 
 msgctxt "#30071"
 msgid "Play music tracks in the pre-race song selection screen. In the original game, playback of the selected track would not start until the race began."
-msgstr ""
+msgstr "Reproduce las pistas de música en la pantalla de selección de canción previa a la carrera. En el juego original, la reproducción de la pista seleccionada no empezaba hasta que comenzaba la carrera."
 
 msgctxt "#30072"
 msgid "Replace distorted audio samples present in the original game (caused by corrupt ROM data) with corrected versions. Requires the patched audio ROM 'opr-10188.71f' in the game content directory."
-msgstr ""
+msgstr "Sustituye las muestras de audio distorsionadas del juego original (causadas por datos de ROM corruptos) por versiones corregidas. Requiere la ROM de audio parcheada 'opr-10188.71f' en el directorio del contenido del juego."
 
 msgctxt "#30073"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30074"
 msgid "Configure gear shift behaviour, analog input and haptic feedback settings."
-msgstr ""
+msgstr "Configura los ajustes de cambio de marchas, entrada analógica y respuesta háptica."
 
 msgctxt "#30075"
 msgid "Set gear shift behaviour. 'Manual': press Gear button to toggle low/high. 'Manual Cabinet': hold Gear button to shift low (high by default). 'Manual 2 Buttons': separate Gear buttons for low/high. 'Automatic': no gear shift required."
-msgstr ""
+msgstr "Indica el comportamiento del cambio de marchas. 'Manual': pulsar el botón de cambio para alternar entre corta y larga. 'Manual Cabina': mantener pulsado el botón de cambio para usar la corta (larga por defecto). 'Manual 2 Botones': botones de cambio separados para corta y larga. 'Automático': no es necesario cambiar de marcha."
 
 msgctxt "#30076"
 msgid "Enable analog steering, acceleration and breaking via the left stick and triggers of an analog gamepad (with D-Pad, 'Accelerate' and 'Brake' buttons producing a purely digital response). When disabled, analog input is simulated based on the duration of digital button presses."
-msgstr ""
+msgstr "Activa la dirección, aceleración y frenada analógicas mediante el stick izquierdo y los gatillos de un mando analógico (la cruceta y los botones 'Acelerar' y 'Frenar' producen una respuesta puramente digital). Si está desactivado, la entrada analógica se simula según la duración de las pulsaciones de los botones digitales."
 
 msgctxt "#30077"
 msgid "Set rate of change of simulated analog input when using a digital D-Pad for steering. Ignored when 'Input > Analog Controls' is enabled."
-msgstr ""
+msgstr "Indica la velocidad de variación de la entrada analógica simulada al usar una cruceta digital para la dirección. Se ignora cuando 'Entrada > Controles Analógicos' está activado."
 
 msgctxt "#30078"
 msgid "Set rate of change of simulated analog input when using digital buttons for acceleration/braking. Ignored when 'Input > Analog Controls' is enabled."
-msgstr ""
+msgstr "Indica la velocidad de variación de la entrada analógica simulada al usar botones digitales para acelerar/frenar. Se ignora cuando 'Entrada > Controles Analógicos' está activado."
 
 msgctxt "#30079"
 msgid "Set intensity of gamepad rumble effects."
-msgstr ""
+msgstr "Indica la intensidad de los efectos de vibración del mando."
 
 msgctxt "#30080"
 msgid "Game Engine"
-msgstr ""
+msgstr "Motor del Juego"
 
 msgctxt "#30081"
 msgid "Configure settings that change or enhance the base functionality of the original game engine."
-msgstr ""
+msgstr "Configura ajustes que cambian o mejoran la funcionalidad base del motor del juego original."
 
 msgctxt "#30082"
 msgid "Select track layouts from the Japanese version of the game instead of those from the final Western release. Increases game difficulty by introducing sharper unforgiving hills and more aggressive turns."
-msgstr ""
+msgstr "Selecciona los trazados de la versión japonesa del juego en lugar de los de la versión occidental final. Aumenta la dificultad del juego con colinas más pronunciadas e implacables y curvas más agresivas."
 
 msgctxt "#30083"
 msgid "Enable the 'freeplay' mode of the original arcade machine, where no coins are required to play."
-msgstr ""
+msgstr "Activa el modo 'juego libre' de la máquina arcade original, en el que no se necesitan monedas para jugar."
 
 msgctxt "#30084"
 msgid "Enable computer control of the car during all races."
-msgstr ""
+msgstr "Activa el control del coche por el ordenador durante todas las carreras."
 
 msgctxt "#30085"
 msgid "Increase tyre grip to reduce lateral sliding while cornering."
-msgstr ""
+msgstr "Aumenta el agarre de los neumáticos para reducir el deslizamiento lateral en las curvas."
 
 msgctxt "#30086"
 msgid "Prevent the usual speed reduction when driving away from the road surface."
-msgstr ""
+msgstr "Evita la reducción de velocidad habitual al salirse de la carretera."
 
 msgctxt "#30087"
 msgid "Reduce the effect of collisions with traffic vehicles."
-msgstr ""
+msgstr "Reduce el efecto de las colisiones con los vehículos del tráfico."
 
 msgctxt "#30088"
 msgid "Increase engine torque and raise the maximum vehicle speed."
-msgstr ""
+msgstr "Aumenta el par del motor y la velocidad máxima del vehículo."
 
 msgctxt "#30089"
 msgid "Select the Ferrari body colour."
-msgstr ""
+msgstr "Selecciona el color de la carrocería del Ferrari."
 
 msgctxt "#30090"
 msgid "Set initial time limit when starting Stage 1. Associated difficulty rating also affects how much time is added by the 'Extend Time' feature at the end of each stage."
-msgstr ""
+msgstr "Indica el límite de tiempo inicial al empezar la Etapa 1. La dificultad asociada también afecta al tiempo que añade la función 'Extend Time' al final de cada etapa."
 
 msgctxt "#30091"
 msgid "Set density of on-screen traffic. Higher difficulty levels cause more traffic objects to spawn. Varies on a per-stage basis."
-msgstr ""
+msgstr "Indica la densidad del tráfico en pantalla. Los niveles de dificultad más altos hacen que aparezcan más vehículos. Varía en cada etapa."
 
 msgctxt "#30092"
 msgid "Remove the object slot limit present in the original game. Prevents the disappearance of random elements in 'busy' levels, e.g. archway segments in the Gateway stage."
-msgstr ""
+msgstr "Elimina el límite de objetos del juego original. Evita que desaparezcan elementos al azar en los niveles 'cargados', p. ej. los segmentos de arcos de la etapa Gateway."
 
 msgctxt "#30093"
 msgid "Replace Stage 1 (Coconut Beach) with an early, unused prototype contained in the original game data. Considered more difficult than the final Japanese and western versions of the track, and contains some scenery errors."
-msgstr ""
+msgstr "Sustituye la Etapa 1 (Coconut Beach) por un prototipo temprano sin usar incluido en los datos del juego original. Se considera más difícil que las versiones finales japonesa y occidental del trazado, y contiene algunos errores de escenario."
 
 msgctxt "#30094"
 msgid "Replace the original attract mode with an enhanced version featuring improved AI and cycling camera views."
-msgstr ""
+msgstr "Sustituye el modo de atracción original por una versión mejorada con una IA mejorada y vistas de cámara alternas."
 
 msgctxt "#30095"
 msgid "Spawn traffic objects randomly. When disabled, the fixed patterns of the original game are used."
-msgstr ""
+msgstr "Genera el tráfico de forma aleatoria. Si está desactivado, se usan los patrones fijos del juego original."
 
 msgctxt "#30096"
 msgid "Correct a number of minor graphical and base engine errors present in the original game. Includes fixes for shadow/sprite rendering glitches, wrong millisecond values shown when passing checkpoints and improper centering of the steering wheel."
-msgstr ""
+msgstr "Corrige varios errores menores gráficos y del motor base del juego original. Incluye correcciones de fallos de renderizado de sombras/sprites, valores de milisegundos incorrectos al pasar los puntos de control y el centrado incorrecto del volante."
 
 msgctxt "#30097"
 msgid "Correct a number of timing-related errors present in the original game. Includes fixes for the stage time counter decreasing ~7% slower than actual clock time, and the game over state occurring one second after the timer reaches zero."
-msgstr ""
+msgstr "Corrige varios errores de temporización del juego original. Incluye correcciones del contador de tiempo de la etapa, que disminuía un ~7% más lento que el reloj real, y del fin de la partida, que se producía un segundo después de que el temporizador llegara a cero."
 
 msgctxt "#30098"
 msgid "Set number of laps to race on any track in 'Time Trial' mode."
-msgstr ""
+msgstr "Indica el número de vueltas de cualquier circuito en el modo 'Contrarreloj'."
 
 msgctxt "#30099"
 msgid "Set maximum number of traffic objects that can appear on-screen simultaneously in 'Time Trial' mode."
-msgstr ""
+msgstr "Indica el número máximo de vehículos que pueden aparecer a la vez en pantalla en el modo 'Contrarreloj'."
 
 msgctxt "#30100"
 msgid "Set maximum number of traffic objects that can appear on-screen simultaneously in 'Continuous' mode."
-msgstr ""
+msgstr "Indica el número máximo de vehículos que pueden aparecer a la vez en pantalla en el modo 'Continuo'."
 
 msgctxt "#30101"
 msgid "Show debug information in the on-screen HUD: level position, height pattern, sprite pattern."
-msgstr ""
+msgstr "Muestra información de depuración en el HUD en pantalla: posición en el nivel, patrón de altura, patrón de sprites."
 
 msgctxt "#30102"
 msgid "Show Menu at Start"
-msgstr ""
+msgstr "Mostrar Menú al Inicio"
 
 msgctxt "#30103"
 msgid "Menu Road Scroll Speed"
-msgstr ""
+msgstr "Velocidad de Desplazamiento de la Carretera del Menú"
 
 msgctxt "#30104"
 msgid "Frame Rate"
@@ -311,15 +311,15 @@ msgstr "Modo de Alta Resolución"
 
 msgctxt "#30107"
 msgid "Enable Audio"
-msgstr ""
+msgstr "Activar Audio"
 
 msgctxt "#30108"
 msgid "Custom WAV Volume"
-msgstr "Volúmen Personalizado WAV"
+msgstr "Volumen WAV Personalizado"
 
 msgctxt "#30109"
 msgid "Advertise Sound (Restart)"
-msgstr "Sonido de Aviso (Reiniciar)"
+msgstr "Sonido en Modo de Atracción (Reiniciar)"
 
 msgctxt "#30110"
 msgid "Preview Music (Restart)"
@@ -331,7 +331,7 @@ msgstr "Corregir Muestras (Reiniciar)"
 
 msgctxt "#30112"
 msgid "Gear Mode"
-msgstr "Modo Transmisión"
+msgstr "Modo de Cambio de Marchas"
 
 msgctxt "#30113"
 msgid "Analog Controls"
@@ -339,11 +339,11 @@ msgstr "Controles Analógicos"
 
 msgctxt "#30114"
 msgid "Digital Steer Speed (Restart)"
-msgstr "Velocidad Dirección Digital (Reiniciar)"
+msgstr "Velocidad de Dirección Digital (Reiniciar)"
 
 msgctxt "#30115"
 msgid "Digital Pedal Speed (Restart)"
-msgstr "Velocidad Pedal Digital( Reiniciar)"
+msgstr "Velocidad del Pedal Digital (Reiniciar)"
 
 msgctxt "#30116"
 msgid "Haptic Feedback Strength"
@@ -375,11 +375,11 @@ msgstr "Parachoques Resistente"
 
 msgctxt "#30123"
 msgid "Faster Car"
-msgstr "Coche Rápido"
+msgstr "Coche Más Rápido"
 
 msgctxt "#30124"
 msgid "Car Color"
-msgstr "Color de Coche"
+msgstr "Color del Coche"
 
 msgctxt "#30125"
 msgid "Time Limit (Restart)"
@@ -395,7 +395,7 @@ msgstr "Objetos de Nivel Extra (Reiniciar)"
 
 msgctxt "#30128"
 msgid "Use Prototype Stage 1 (Restart)"
-msgstr "Usar Prototipo Etapa 1 (Reiniciar)"
+msgstr "Usar Etapa 1 Prototipo (Reiniciar)"
 
 msgctxt "#30129"
 msgid "New Attract Mode (Restart)"
@@ -415,11 +415,11 @@ msgstr "Corregir Errores de Sincronización (Reiniciar)"
 
 msgctxt "#30133"
 msgid "Time Trial Laps (Restart)"
-msgstr "Vueltas Cronometradas (Reiniciar)"
+msgstr "Vueltas en Contrarreloj (Reiniciar)"
 
 msgctxt "#30134"
 msgid "Time Trial Traffic Level (Restart)"
-msgstr "Nivel de Tráfico Cronometrado (Reiniciar)"
+msgstr "Nivel de Tráfico en Contrarreloj (Reiniciar)"
 
 msgctxt "#30135"
 msgid "Continuous Mode Traffic Level (Restart)"
