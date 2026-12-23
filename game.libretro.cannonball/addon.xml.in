@@ -24,6 +24,7 @@
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>
 		</assets>
+		<summary lang="ca_ES">Cannonball</summary>
 		<summary lang="cs_CZ">Cannonball</summary>
 		<summary lang="da_DK">Cannonball</summary>
 		<summary lang="en_GB">Cannonball</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Cannonball</summary>
 		<summary lang="sv_SE">Cannonball</summary>
 		<summary lang="zh_CN">加农炮</summary>
+		<description lang="ca_ES">Cannonball és una versió millorada de l&apos;influent joc de curses arcade OutRun, dissenyat per Yu Suzuki el 1986.[CR][CR]Nota: calen els fitxers de la revisió B d&apos;OutRun. Consulteu el fitxer [I]roms needed.txt[/I].</description>
 		<description lang="cs_CZ">Cannonball je vylepšená verze přelomové arkádové závodní hry OutRun, kterou v roce 1986 navrhl Yu Suzuki.[CR][CR]Poznámka: jsou potřeba soubory OutRun Revision B. Podívejte se do souboru [I]roms needed.txt[/I].</description>
 		<description lang="en_GB">Cannonball is an enhanced version of the seminal arcade racer OutRun designed by Yu Suzuki in 1986.[CR][CR]Note: OutRun Revision B files are needed. See the file [I]roms needed.txt[/I].</description>
 		<description lang="es_ES">Cannonball es una versión mejorada del mítico arcade de carreras OutRun, diseñado por Yu Suzuki en 1986.[CR][CR]Nota: Se necesitan los archivos de la Revisión B de OutRun. Ver el archivo [I]roms needed.txt[/I].</description>
